@@ -1,0 +1,203 @@
+body{
+    padding: 0%;
+    margin: 0%;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  grid-template-rows: 80px 1fr;
+
+  height: 100vh;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  grid-template-rows: 150px 1fr;
+  height: 100vh;
+}
+
+/*   Sidebar */
+
+.sidebar {
+  background: #1992d4;
+  grid-row: 1 / 3;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  gap: 40px;
+}
+
+h2 {
+color: aliceblue;
+ display: flex;
+ align-items: center;
+  gap: 10px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  color: aliceblue;
+  font-weight: bold;
+}
+
+.sidebar li { /* dia gabung dia2 jadi kat center */
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.menu-top {
+  margin-bottom: 40px;
+}
+/*   Sidebar */
+
+/*   Header */
+.header {
+  grid-column: 2 / 3;
+  background: whitesmoke;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 60px 80px;
+  padding: 20px;
+}
+
+.top-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.bottom-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.bottom-right {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  padding-right: 20px;
+  align-items: center;
+}
+
+input {
+  width: 70%;
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  background: #e2e8f0;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-bar input {
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  background: #e2e8f0;
+  width: 400px;
+}
+
+.Yoodo {
+  width: 30px;
+  border-radius: 50%;
+}
+
+.Yoodo-large {
+  width: 50px;
+  border-radius: 50%;
+}
+
+.bottom-right button {
+  padding: 8px 35px;
+  border: none;
+  border-radius: 20px;
+  background: #1992d4;
+  color: white;
+  font-weight: 600;
+  
+}
+
+/*   Header */
+
+/* Main-Content*/
+
+.main-content {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 20px;
+  padding: 20px;
+  background-color: beige;
+  align-self: start;
+  height: calc(100vh - 100px);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  height: fit-content;
+  border-radius: 8px;
+  border-left: 6px solid orange;
+  position: relative;
+}
+
+.card::after{
+  content: "star visibility share";
+  font-family: "Material Icons";
+  position: absolute;
+  bottom: 10px;
+  right: 15px;
+  font-size: 20px;
+  letter-spacing: 10px;
+}
+
+.side-content{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+  height:100%;
+}
+
+.announcements,
+.trending{
+  flex:1;
+  background-color: white;
+  padding: 10px;
+  height: fit-content;
+}
+
+.trend{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.trend img{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+}
+
+
+
+/* Main-content*/
